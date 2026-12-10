@@ -15,7 +15,17 @@ questions = [
     "When are examinations conducted?",
     "How can I pay college fees?",
     "Where is the college library?",
-    "How can I contact the college?"
+    "How can I contact the college?",
+    "What is BCA?",
+    "What is the full form of BCA?",
+    "What does BCA stand for?",
+    "What is artificial intelligence?",
+    "What is AI?",
+    "What is Python?",
+    "What is HTML?",
+    "What is machine learning?",
+    "What is computer science?",
+    "What is a programming language?"
 ]
 
 # Chatbot answers
@@ -25,7 +35,17 @@ answers = [
     "Please check the official examination timetable.",
     "Contact the college office for fee payment details.",
     "Please check the college campus directory for the library location.",
-    "Please contact the official college office."
+    "Please contact the official college office.",
+    "BCA stands for Bachelor of Computer Applications. It is an undergraduate course focused on computers and software.",
+    "The full form of BCA is Bachelor of Computer Applications.",
+    "BCA stands for Bachelor of Computer Applications.",
+    "Artificial Intelligence is a technology that enables computers to perform tasks that usually require human intelligence.",
+    "AI stands for Artificial Intelligence.",
+    "Python is a popular programming language used in software development, automation and data science.",
+    "HTML stands for HyperText Markup Language. It is used to create web pages.",
+    "Machine learning is a branch of AI that allows computers to learn from data.",
+    "Computer science is the study of computers, software and computational systems.",
+    "A programming language is used to give instructions to a computer."
 ]
 
 # AI model
@@ -103,3 +123,4 @@ if user_question:
     })
 
     st.rerun()
+
