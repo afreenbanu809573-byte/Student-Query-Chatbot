@@ -10,6 +10,8 @@ st.set_page_config(
 
 # Student questions
 questions = [
+    "Hi?",
+    "My name is?",
     "What courses are available?",
     "How can I check my attendance?",
     "When are examinations conducted?",
@@ -30,6 +32,8 @@ questions = [
 
 # Chatbot answers
 answers = [
+    "Hello how can I help you.",
+    "Hi nice to have a conversation with you.",
     "Please check the college prospectus for available courses.",
     "You can check attendance through your college portal.",
     "Please check the official examination timetable.",
